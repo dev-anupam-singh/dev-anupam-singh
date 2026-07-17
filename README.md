@@ -66,12 +66,9 @@
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=dev-anupam-singh&show_icons=true&theme=tokyonight"/>
-
-<img src="https://streak-stats.demolab.com?user=dev-anupam-singh&theme=tokyonight"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-anupam-singh&layout=compact&theme=tokyonight"/>
-
+<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=dev-anupam-singh&show_icons=true&theme=tokyonight" />
+<img src="https://streak-stats.demolab.com?user=dev-anupam-singh&theme=tokyonight" />
+<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=dev-anupam-singh&layout=compact&theme=tokyonight" />
 </p>
 
 ---
