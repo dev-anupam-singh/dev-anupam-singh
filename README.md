@@ -67,7 +67,7 @@
 <p align="center">
 
 <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=dev-anupam-singh&show_icons=true&theme=tokyonight" />
-<img src="https://streak-stats.demolab.com?user=dev-anupam-singh&theme=tokyonight" />
+ 
 <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=dev-anupam-singh&layout=compact&theme=tokyonight" />
 </p>
 
@@ -76,7 +76,7 @@
 ## 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=dev-anupam-singh&theme=tokyonight&row=1&column=6"/>
+ <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dev-anupam-singh&theme=tokyonight" />
 </p>
 
 ---
